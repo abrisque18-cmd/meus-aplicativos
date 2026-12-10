@@ -1,0 +1,10 @@
+# regras de bloqueio, uma substring por linha (minusculas)
+unsafe
+crack
+piracy
+sign_check
+sigcheck
+risk_control
+mod_detect
+hook_check
+pkg_modal
