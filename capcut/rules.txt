@@ -1,1 +1,1 @@
-template.js
+unsafe,crack,piracy,sign_check,sigcheck,risk_control,mod_detect,hook_check,pkg_modal,pkg_check,verify_check,anti_cheat
